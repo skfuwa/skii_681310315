@@ -40,11 +40,7 @@ public class AudioManager : MonoBehaviour
         if (i < bgm.Length)
             bgm[i].Play();
     }
-    public void PlaySFX(int i)
-    {
-        if (i < sfx.Length)
-            sfx[i].PlayOneShot(sfx[i].clip);
-    }
+    
     public void AdjustMasterVolume(float volume)
     {
 
